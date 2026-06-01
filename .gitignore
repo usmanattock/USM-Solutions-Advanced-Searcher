@@ -1,0 +1,38 @@
+# ── Python ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.spec
+*.egg
+
+# ── Virtual env ────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── IDE / Editor ───────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Project runtime files ─────────────────────────────
+database/*.db
+database/*.db-shm
+database/*.db-wal
+cache/
+thumbnails/
+logs/
+*.log
+__pycache__/
+
+# ── PyInstaller output ────────────────────────────────
+*.exe
