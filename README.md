@@ -93,7 +93,7 @@ Originally developed as an internal tool at **USM Solutions**, it's now open-sou
 
 ```powershell
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/USM_Solutions_Advanced_Searcher.git
+git clone https://github.com/usmanattock/USM-Solutions-Advanced-Searcher.git
 cd USM_Solutions_Advanced_Searcher
 
 # Install dependencies
@@ -268,8 +268,8 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 **USM Solutions** — Built with ❤️ for the developer community.
 
-- GitHub: [@your-username](https://github.com/YOUR_USERNAME)
-- Website: [usmsolutions.com](https://usmsolutions.com)
+- GitHub: [@usmanattock](https://github.com/usmanattock)
+- Website: [usmanali.pk](https://usmanali.pk)
 
 ---
 
